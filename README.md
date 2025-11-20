@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Arta 👋
 
-<!--
-**artakjato/artakjato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior developer currently studying at Technigo.  
+Interested in frontend, backend-lite and full-stack learning.
 
-Here are some ideas to get you started:
+### 🔧 Tech I'm working with
+- JavaScript  
+- TypeScript  
+- React  
+- Node.js  
+- HTML & CSS  
+- Tailwind  
+- MongoDB  
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 What I'm focusing on
+Building clear, simple and user-friendly interfaces.  
+Learning full-stack patterns and improving my problem-solving.
+
+### 📹 Video intro
+Here’s a short video where I introduce myself:  
+[insert your video link]
+
+### 🔗 Connect with me
+LinkedIn: https://www.linkedin.com/in/arta-kjato/
