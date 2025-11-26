@@ -18,8 +18,8 @@ Building clear, simple and user-friendly interfaces.
 Learning full-stack patterns and improving my problem-solving.
 
 ### 📹 Video intro
-Here’s a short video where I introduce myself:  
-[insert your video link]
+Here’s a short video where I introduce myself
+
 
 ### 🔗 Connect with me
 LinkedIn: https://www.linkedin.com/in/arta-kjato/
