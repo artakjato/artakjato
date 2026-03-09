@@ -1,28 +1,29 @@
-# Hi, I'm Arta 👋
+Hi, I'm Arta 👋
 
 Frontend Developer based in Stockholm.
+
 I build interactive web applications using React, TypeScript and modern frontend tools.
+Background in tech recruitment and program coordination, now focused on building clear, user-friendly interfaces.
 
-Background in tech recruitment and people operations, now focused on building user-friendly interfaces and developer tools.
-Interested in frontend, backend-lite and full-stack learning.
+🚀 Featured Project
+Vari — Interactive Map of the Tech Ecosystem
+A web application that visualizes the tech landscape and helps users explore industries, roles, tools and technologies.
 
-### 🔧 Tech I'm working with
-- JavaScript  
-- TypeScript  
-- React  
-- Node.js  
-- HTML & CSS  
-- Tailwind  
-- MongoDB  
-- Git & GitHub  
+Tech
+React · TypeScript · Tailwind · Vite
 
-### 🎯 What I'm focusing on
-Building clear, simple and user-friendly interfaces.  
-Learning full-stack patterns and improving my problem-solving.
+GitHub
+https://github.com/artakjato/vari
 
-### 📹 Video intro
-Here’s a short video where I introduce myself
+Tech I'm working with
 
+• JavaScript
+• TypeScript
+• React
+• HTML & CSS
+• Tailwind
+• Git & GitHub
 
-### 🔗 Connect with me
-LinkedIn: https://www.linkedin.com/in/arta-kjato/
+Connect with me
+LinkedIn
+https://www.linkedin.com/in/arta-kjato/
