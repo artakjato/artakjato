@@ -1,6 +1,9 @@
 # Hi, I'm Arta 👋
 
-Junior developer currently studying at Technigo.  
+Frontend Developer based in Stockholm.
+I build interactive web applications using React, TypeScript and modern frontend tools.
+
+Background in tech recruitment and people operations, now focused on building user-friendly interfaces and developer tools.
 Interested in frontend, backend-lite and full-stack learning.
 
 ### 🔧 Tech I'm working with
