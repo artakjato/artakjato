@@ -27,3 +27,5 @@ Tech I'm working with
 Connect with me
 LinkedIn
 https://www.linkedin.com/in/arta-kjato/
+
+Proud moment: On June 3rd, my team and I won firts place at the SAKU Safe & Healthy Workplace Hackathon! Code available here 👇
