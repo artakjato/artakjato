@@ -1,3 +1,4 @@
+
 <p align="center">
   <a href="https://github.com/artakjato"><img src="arta-header.png" width="100%" alt="Arta Kjato — Frontend development, problem-solving and a human perspective" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;size=34&amp;duration=2000&amp;pause=1600&amp;color=E5EE4E&amp;background=0A0A0A&amp;center=true&amp;vCenter=true&amp;width=854&amp;height=64&amp;lines=%3E%20building%20with%20React%20%2B%20TypeScript.%3B%3E%20curious%20about%20how%20things%20work.%3B%3E%20people%20first.%20always%20learning." width="100%" alt="Building with React and TypeScript. Curious about how things work. People first, always learning." />
@@ -11,20 +12,39 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/1st%20place-S%C3%84KU%20Hackathon-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="First place at the SÄKU Hackathon" />
-  <img src="https://img.shields.io/badge/2-frontend%20internships-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="Two frontend development internships" />
+
+  <!-- CHANGE 1: Updated achievement badge -->
+  <img src="https://img.shields.io/badge/React%20%2B%20TypeScript-Frontend%20Development-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="React and TypeScript Frontend Development" />
+  <!-- END CHANGE 1 -->
+
   <img src="https://img.shields.io/badge/2026-Technigo%20graduate-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="Technigo Web Development graduate 2026" />
 </p>
 
 <h2>🧬 about</h2>
 
-<pre><code>me = {
-    "does":     "Frontend development with React &amp; TypeScript",
-    "based":    "Stockholm, Sweden",
-    "was":      "Recruitment, HR &amp; people operations",
-    "studied":  "Technigo Web Development · MBA (HRM)",
-    "building": ["Vari", "Prevent Asbestos"],
-    "cares":    ["clear interfaces", "problem-solving", "people"],
-}</code></pre>
+<!-- CHANGE 2: TypeScript biography replaces Python -->
+
+```typescript
+const arta = {
+  role: "Frontend Developer",
+  location: "Stockholm, Sweden",
+
+  tech: ["React", "TypeScript", "JavaScript"],
+
+  background: "Recruitment & People Operations",
+  education: ["Technigo Web Development", "MBA"],
+
+  projects: ["Vari", "Prevent Asbestos"],
+
+  interests: [
+    "Problem-solving",
+    "Human-centered development",
+    "Community building",
+  ],
+};
+```
+
+<!-- END CHANGE 2 -->
 
 I enjoy turning ideas into working features, figuring out why things don't work (and getting them to work), and making interfaces straightforward to use. My background in people-focused roles shapes how I collaborate and think about the people using what I build.
 
@@ -92,9 +112,17 @@ I enjoy turning ideas into working features, figuring out why things don't work 
 
 ## 🧰 stack
 
+<!-- CHANGE 3: Updated technology icons and added Zustand -->
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nodejs,express,mongodb,jest,git,github,vscode,figma&amp;perline=14&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind, Node.js, Express, MongoDB, Jest, Git, GitHub, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,express,mongodb,jest,git,github&amp;perline=7&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind, Vite, Node.js, Express, MongoDB, Jest, Git, GitHub" />
 </p>
+
+<p align="center">
+  <b>Also working with Zustand for state management.</b>
+</p>
+
+<!-- END CHANGE 3 -->
 
 <p align="center"><b>Working on something interesting? I'd love to hear about it.</b></p>
 
