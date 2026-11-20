@@ -13,9 +13,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/1st%20place-S%C3%84KU%20Hackathon-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="First place at the SÄKU Hackathon" />
 
-  <!-- CHANGE 1: Updated achievement badge -->
+
   <img src="https://img.shields.io/badge/React%20%2B%20TypeScript-Frontend%20Development-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="React and TypeScript Frontend Development" />
-  <!-- END CHANGE 1 -->
+
 
   <img src="https://img.shields.io/badge/2026-Technigo%20graduate-ECBDD8?style=for-the-badge&amp;labelColor=0A0A0A" alt="Technigo Web Development graduate 2026" />
 </p>
@@ -90,7 +90,7 @@ I enjoy turning ideas into working features, figuring out why things don't work 
       <h3>🦺 <a href="https://github.com/artakjato/prevent-asbestos">Prevent Asbestos</a></h3>
       <sub><b>SÄKU Hackathon · first-place team</b></sub>
       <p>A mobile-first, bilingual tool helping field workers explore potential asbestos risks and practical next steps.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Vite</code></p>
+      <p><code>React</code> <code>TypeScript</code> <code>JavaScript</code> <code>Vite</code></p>
       <a href="https://github.com/artakjato/prevent-asbestos"><img src="https://img.shields.io/badge/view-source%20code-A21517?style=for-the-badge&amp;labelColor=0A0A0A" alt="See Prevent Asbestos source code" /></a>
     </td>
   </tr>
